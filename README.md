@@ -1,7 +1,7 @@
 # Relievo for Revit
 
 **An AI agent that works inside Revit.** You say what you need ("make the sheet set for these panels", "tag every door
-on level 2", "why is this model slow") and it does the work in the model you have open, through 400+ purpose-built
+on level 2", "why is this model slow") and it does the work in the model you have open, through 430+ purpose-built
 tools, one undo per change.
 
 Revit 2022 · 2024 · 2025 · 2026 · 2027 &nbsp;|&nbsp; latest release **1.0.3** &nbsp;|&nbsp;
@@ -28,7 +28,7 @@ A GRC shop-drawing sheet, built from the live model until it matches the client'
 
 Used this way on three freelance GRC packages and a resort façade in the UAE.
 
-## What's inside (426 tools in the current build)
+## What's inside (431 tools in the newest build; areas below counted on the 426-tool November build)
 
 | Area | Tools | Examples |
 |---|---:|---|
@@ -59,6 +59,8 @@ Used this way on three freelance GRC packages and a resort façade in the UAE.
 - **It says why it's stuck.** If a Revit dialog is blocking the call, the agent is told which one.
 - **Crash evidence.** Each risky call is written down before it starts; if Revit ever dies, the cause is on disk.
 - **It learns.** When a step fails and then works, it writes a lesson and reads it next time.
+- **A backup before anything big.** A call judged big first copies the open model (kept on its own ledger, restorable beside the model).
+- **Teach.** It reads Revit's own journal of what *you* did and turns that stretch of work into steps it can run again.
 </details>
 
 <details>
