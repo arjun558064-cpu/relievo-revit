@@ -26,7 +26,7 @@ A GRC shop-drawing sheet, built from the live model until it matches the client'
 | 7 | where the model is wrong, fixes the family, not the drawing | `make_fabrication_family`, `reload_family` |
 | 8 | revision cloud, save, report what changed | `create_revision_cloud`, `save_document`, `get_changes` |
 
-Used this way on three freelance GRC packages and a large GRC façade project in the UAE.
+Used this way on the H2 GRC Canopy, H2 GRC Columns and D1 All-Day-Dining packages, and on the Wynn Al Marjan Island GRC façade in the UAE.
 
 ## What's inside (431 tools in the newest build; areas below counted on the 426-tool November build)
 
